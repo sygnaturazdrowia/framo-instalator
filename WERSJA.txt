@@ -1,0 +1,2 @@
+Framo 1.35.0 (build 254)
+Instalator: Framo.dmg – Apple Silicon i Intel, macOS 15 lub nowszy.

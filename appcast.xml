@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Framo</title>
+    <item>
+      <title>Framo 1.35.0</title>
+      <pubDate>Wed, 09 Dec 2026 00:06:36 +0100</pubDate>
+      <sparkle:version>254</sparkle:version>
+      <sparkle:shortVersionString>1.35.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Framo 1.35.0</h3><ul><li>Długi zrzut jako PDF: miniaturka długiego zrzutu ma przycisk „PDF”. Dzieli zrzut na strony A4 (cięcie w odstępie, nie przez tekst), zapisuje plik w folderze zrzutów i kopiuje go do schowka – od razu do wklejenia w wiadomość. Komunikatory i poczta pomniejszają wysokie obrazy i tekst robi się nieczytelny; PDF idzie jako dokument, bez pomniejszania.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/sygnaturazdrowia/framo-instalator/main/Framo-1.35.0-254.zip" length="8200353" type="application/octet-stream" sparkle:edSignature="vLtoi0o2FdbSeoCASQyX/qayYk4stVlbe3Y2wDlyQDAqy5888x0gvYvUMIqFueR8WtdI5fl1NX1lkveZpuZjBQ=="/>
+    </item>
+  </channel>
+</rss>
